@@ -1873,11 +1873,12 @@ Object.assign(KOMAP, {
 (function(){
   var host=document.getElementById('genesis1-body');
   GEN1.verses.forEach(function(v){
+    var numbered=false;
     v.lines.forEach(function(ln,idx){
       if(ln.stanza){ var d=document.createElement('div'); d.className='stanza'; host.appendChild(d); return; }
       var sp=document.createElement('span');
       sp.className='line'+(ln.indent?' i'+ln.indent:'')+(ln.chain?' chain':'');
-      if(idx===0){ var vn=document.createElement('span'); vn.className='vn'; vn.textContent=v.verse; sp.appendChild(vn); }
+      if(!numbered){ numbered=true; var vn=document.createElement('span'); vn.className='vn'; vn.textContent=v.verse; sp.appendChild(vn); }
       sp.appendChild(document.createTextNode(ln.text));
       host.appendChild(sp);
     });
