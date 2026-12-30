@@ -1,0 +1,694 @@
+{
+  "book": "창세기",
+  "chapter": 1,
+  "verses": [
+    {
+      "verse": 1,
+      "lines": [
+        {
+          "text": "태초에",
+          "indent": 0
+        },
+        {
+          "text": "하나님이 하늘과 땅을 창조하셨다",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 2,
+      "lines": [
+        {
+          "text": "땅은 혼돈하고 공허하며",
+          "indent": 0
+        },
+        {
+          "text": "어둠이 깊음 위에 있고",
+          "indent": 1
+        },
+        {
+          "text": "하나님의 영이 물 위에 움직이고 계셨다",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 3,
+      "lines": [
+        {
+          "stanza": true
+        },
+        {
+          "text": "하나님이 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"빛이 있으라\"",
+          "indent": 1
+        },
+        {
+          "text": "빛이 있었다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 4,
+      "lines": [
+        {
+          "text": "하나님이 빛을 보셨다, 좋았다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "하나님이 빛과 어둠을 나누셨다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 5,
+      "lines": [
+        {
+          "text": "하나님이 빛을 낮이라 부르셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "어둠을 밤이라 부르셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "저녁이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "아침이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "첫째 날",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 6,
+      "lines": [
+        {
+          "stanza": true
+        },
+        {
+          "text": "하나님이 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"궁창이 있으라",
+          "indent": 1
+        },
+        {
+          "text": "물 가운데,",
+          "indent": 2
+        },
+        {
+          "text": "물을 물과 나누게 하라\"",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 7,
+      "lines": [
+        {
+          "text": "하나님이 궁창을 만드셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "궁창 아래 있는 물과",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "궁창 위에 있는 물을 나누셨다",
+          "indent": 1
+        },
+        {
+          "text": "그대로 되었다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 8,
+      "lines": [
+        {
+          "text": "하나님이 궁창을 하늘이라 부르셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "저녁이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "아침이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "둘째 날",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 9,
+      "lines": [
+        {
+          "stanza": true
+        },
+        {
+          "text": "하나님이 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"하늘 아래 물은",
+          "indent": 1
+        },
+        {
+          "text": "한곳으로 모이라",
+          "indent": 2
+        },
+        {
+          "text": "마른 땅이 드러나라\"",
+          "indent": 1
+        },
+        {
+          "text": "그대로 되었다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 10,
+      "lines": [
+        {
+          "text": "하나님이 마른 땅을 땅이라 부르셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "물이 모인 곳을 바다라 부르셨다",
+          "indent": 0
+        },
+        {
+          "text": "하나님이 보셨다, 좋았다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 11,
+      "lines": [
+        {
+          "text": "하나님이 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"땅은 풀을 내라",
+          "indent": 1
+        },
+        {
+          "text": "씨 맺는 채소와",
+          "indent": 2
+        },
+        {
+          "text": "종류대로 열매 맺는 과일나무를",
+          "indent": 2
+        },
+        {
+          "text": "그 안에 씨가 있는, 땅 위에\"",
+          "indent": 2
+        },
+        {
+          "text": "그대로 되었다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 12,
+      "lines": [
+        {
+          "text": "땅이 풀을 냈다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "종류대로 씨 맺는 채소와",
+          "indent": 1
+        },
+        {
+          "text": "그 안에 씨가 있는 열매 맺는 나무를 종류대로",
+          "indent": 1
+        },
+        {
+          "text": "하나님이 보셨다, 좋았다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 13,
+      "lines": [
+        {
+          "text": "저녁이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "아침이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "셋째 날",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 14,
+      "lines": [
+        {
+          "stanza": true
+        },
+        {
+          "text": "하나님이 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"하늘 궁창에 광명체들이 있으라",
+          "indent": 1
+        },
+        {
+          "text": "낮과 밤을 나누고",
+          "indent": 2
+        },
+        {
+          "text": "징조와 절기와 날과 해가 되게 하라\"",
+          "indent": 2
+        }
+      ]
+    },
+    {
+      "verse": 15,
+      "lines": [
+        {
+          "text": "\"하늘 궁창에서 광명체가 되어",
+          "indent": 1
+        },
+        {
+          "text": "땅을 비추라\"",
+          "indent": 2
+        },
+        {
+          "text": "그대로 되었다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 16,
+      "lines": [
+        {
+          "text": "하나님이 두 큰 광명체를 만드셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "큰 광명체는 낮을 다스리게",
+          "indent": 1
+        },
+        {
+          "text": "작은 광명체는 밤을 다스리게",
+          "indent": 1
+        },
+        {
+          "text": "별들도",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 17,
+      "lines": [
+        {
+          "text": "하나님이 그것들을 하늘 궁창에 두셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "땅을 비추게",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 18,
+      "lines": [
+        {
+          "text": "낮과 밤을 다스리고",
+          "indent": 1
+        },
+        {
+          "text": "빛과 어둠을 나누게",
+          "indent": 1
+        },
+        {
+          "text": "하나님이 보셨다, 좋았다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 19,
+      "lines": [
+        {
+          "text": "저녁이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "아침이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "넷째 날",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 20,
+      "lines": [
+        {
+          "stanza": true
+        },
+        {
+          "text": "하나님이 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"물은 생명을 떼 지어 내라",
+          "indent": 1
+        },
+        {
+          "text": "새는 땅 위 하늘 궁창 면을 날라\"",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 21,
+      "lines": [
+        {
+          "text": "하나님이 큰 바다 짐승들과",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "물이 떼 지어 낸 모든 생물을 종류대로",
+          "indent": 1
+        },
+        {
+          "text": "날개 있는 모든 새를 종류대로 창조하셨다",
+          "indent": 1
+        },
+        {
+          "text": "하나님이 보셨다, 좋았다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 22,
+      "lines": [
+        {
+          "text": "하나님이 그들에게 복 주시며 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"열매 맺고 번성하여",
+          "indent": 1
+        },
+        {
+          "text": "바다 물에 충만하라",
+          "indent": 2
+        },
+        {
+          "text": "새는 땅에 번성하라\"",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 23,
+      "lines": [
+        {
+          "text": "저녁이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "아침이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "다섯째 날",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 24,
+      "lines": [
+        {
+          "stanza": true
+        },
+        {
+          "text": "하나님이 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"땅은 생물을 종류대로 내라",
+          "indent": 1
+        },
+        {
+          "text": "가축과 기는 것과 땅의 짐승을 종류대로\"",
+          "indent": 2
+        },
+        {
+          "text": "그대로 되었다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 25,
+      "lines": [
+        {
+          "text": "하나님이 땅의 짐승을 종류대로",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "가축을 종류대로",
+          "indent": 1
+        },
+        {
+          "text": "땅에 기는 모든 것을 종류대로 만드셨다",
+          "indent": 1
+        },
+        {
+          "text": "하나님이 보셨다, 좋았다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 26,
+      "lines": [
+        {
+          "text": "하나님이 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"우리가 사람을 만들자",
+          "indent": 1
+        },
+        {
+          "text": "우리의 형상대로, 우리의 모양대로",
+          "indent": 2
+        },
+        {
+          "text": "그들이 바다 물고기와 하늘 새와 가축과 온 땅과",
+          "indent": 1
+        },
+        {
+          "text": "땅에 기는 모든 것을 다스리게 하자\"",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 27,
+      "lines": [
+        {
+          "text": "하나님이 사람을 그의 형상대로 창조하셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "하나님의 형상대로 그를 창조하셨다",
+          "indent": 1
+        },
+        {
+          "text": "남자와 여자로 그들을 창조하셨다",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 28,
+      "lines": [
+        {
+          "text": "하나님이 그들에게 복 주셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "하나님이 그들에게 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"열매 맺고 번성하여",
+          "indent": 1
+        },
+        {
+          "text": "땅에 충만하고 땅을 정복하라",
+          "indent": 2
+        },
+        {
+          "text": "바다 물고기와 하늘 새와 땅에 움직이는 모든 생물을 다스리라\"",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 29,
+      "lines": [
+        {
+          "text": "하나님이 말씀하셨다:",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "\"보라, 내가 너희에게 주었다",
+          "indent": 1
+        },
+        {
+          "text": "온 땅 면의 씨 맺는 모든 채소와",
+          "indent": 2
+        },
+        {
+          "text": "씨 맺는 열매 있는 모든 나무를",
+          "indent": 2
+        },
+        {
+          "text": "너희 먹을 것이 되게\"",
+          "indent": 1
+        }
+      ]
+    },
+    {
+      "verse": 30,
+      "lines": [
+        {
+          "text": "\"땅의 모든 짐승과 하늘의 모든 새와 땅에 기는 모든 것에게",
+          "indent": 1
+        },
+        {
+          "text": "생명이 있는 것들에게",
+          "indent": 2
+        },
+        {
+          "text": "모든 푸른 채소를 먹을 것으로 주었다\"",
+          "indent": 1
+        },
+        {
+          "text": "그대로 되었다",
+          "indent": 0,
+          "chain": true
+        }
+      ]
+    },
+    {
+      "verse": 31,
+      "lines": [
+        {
+          "text": "하나님이 그가 만드신 모든 것을 보셨다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "보라, 심히 좋았다",
+          "indent": 1
+        },
+        {
+          "text": "저녁이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "아침이 있었다",
+          "indent": 0,
+          "chain": true
+        },
+        {
+          "text": "여섯째 날",
+          "indent": 1
+        }
+      ]
+    }
+  ]
+}
