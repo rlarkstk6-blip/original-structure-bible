@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>원문 구조 성경</title>
+<style>
+  body { font-family: "Noto Serif KR", serif; margin: 0; background: #faf8f4; color: #222; }
+  header, nav, main, .legend { max-width: 44rem; margin: auto; padding-left: 1rem; padding-right: 1rem; }
+  header { padding-top: 1.4rem; }
+  h1 { font-size: 1.4rem; margin: 0 0 .3rem; }
+  .sub { color: #666; font-size: .92rem; line-height: 1.7; }
+  nav { display: flex; gap: 1rem; flex-wrap: wrap; padding-top: 1rem; padding-bottom: .4rem; border-bottom: 1px solid #ddd; }
+  nav a { color: #555; text-decoration: none; font-size: .92rem; }
+  nav a:hover { color: #000; text-decoration: underline; }
+  main { padding-bottom: 2rem; line-height: 1.85; }
+  section { padding-top: 1.6rem; }
+  h2 { font-size: 1.12rem; margin: 0 0 .6rem; }
+  h3 { font-size: 1rem; margin: 1.2rem 0 .4rem; }
+  p, li { font-size: .98rem; }
+  .controls { display: flex; gap: .5rem; flex-wrap: wrap; margin: .8rem 0; }
+  .controls button { font: inherit; font-size: .85rem; padding: .35rem .8rem; border: 1px solid #bbb; border-radius: 999px; background: #fff; cursor: pointer; }
+  .controls button.on { background: #333; color: #fff; border-color: #333; }
+  .passage { font-size: 1.08rem; line-height: 1.9; }
+  .line { display: block; }
+  .i1 { padding-left: 1.6em; }
+  .i2 { padding-left: 3.2em; }
+  .stanza { height: .9em; }
+  .vn { color: #999; font-size: .72em; vertical-align: super; margin-right: .3em; }
+  body.show-emph .emph { font-weight: 700; text-decoration: underline; text-underline-offset: .25em; }
+  body.show-aspect .aor { color: #b3541e; border-bottom: 2px solid #b3541e; }
+  body.show-aspect .impf { color: #1e5aa8; border-bottom: 2px dotted #1e5aa8; }
+  body.show-aspect .perf { color: #2e7d32; border-bottom: 2px double #2e7d32; }
+  body.show-chain .chain::before { content: "ו "; color: #999; font-size: .85em; }
+  .legend { color: #666; font-size: .85rem; line-height: 1.7; padding-bottom: 2.5rem; }
+  .note { background: #f1ece2; border-radius: .5rem; padding: .8rem 1rem; font-size: .92rem; line-height: 1.75; }
+  .w { cursor: pointer; border-bottom: 1px dotted #b09a6a; }
+  .w:hover { background: #f3ead6; }
+  #popup { position: fixed; left: 50%; bottom: 1rem; transform: translateX(-50%); width: min(26rem, calc(100vw - 2rem));
+    background: #fff; border: 1px solid #ccc; border-radius: .7rem; box-shadow: 0 8px 30px rgba(0,0,0,.18);
+    padding: 1rem 1.1rem; display: none; z-index: 10; line-height: 1.65; }
+  #popup .orig { font-size: 1.25rem; }
+  #popup .meta { color: #777; font-size: .85rem; }
+  #popup .close { float: right; border: none; background: none; font-size: 1.1rem; cursor: pointer; color: #888; }
+</style>
+</head>
+<body>
+<header>
+  <h1>원문 구조 성경</h1>
+  <div class="sub">원어(히브리어·헬라어)의 흐름과 구조가 한국어 번역에서 느껴지게 하는 번역 프로젝트.
+  원문 구조의 날것을 택하고, 행 나누기와 들여쓰기로 해석의 구조를 드러냅니다.<br>독자는 원어를 대충 공부해 본 사람, 규모는 성경 66권 전체입니다. 차별점은 행을 잘 나눠 읽기 편하게 하는 것입니다.</div>
+</header>
+<nav>
+  <a href="#approach">번역 방식</a>
+  <a href="#rules">규칙</a>
+  <a href="#example">예시 비교</a>
+  <a href="#passages">시범 본문</a>
+</nav>
+<main>
+<section id="approach">
+  <h2>번역 방식 — 세 갈래와 우리의 선택</h2>
+  <h3>1. 호흡 단위 번역 (부버·로젠츠바이크, 에버렛 폭스)</h3>
+  <p>성경은 소리 내어 읽는 책이므로, 산문까지 포함해 본문 전체를 호흡 단위(콜론)로 끊어
+  자유시처럼 인쇄합니다. 반복과 핵심어의 울림을 그대로 살립니다. 우리가 택한 방향입니다.</p>
+  <h3>2. 평행법 시행 번역 (현대 영어 성경, 표준새번역·공동번역)</h3>
+  <p>시 부분만 시행 구조로 편집합니다. 히브리 시의 기본 단위는 두 행이 짝을 이루는 이행 구조이며,
+  둘째 행이 첫째 행을 반복·강화·전환하는 관계에서 의미가 생깁니다.</p>
+  <h3>3. 산문체 유지 (개역개정 등 전통 역본)</h3>
+  <p>절 단위로 이어 붙입니다. 암송과 인용에는 편하지만 평행 구조가 보이지 않습니다.</p>
+  <div class="note">행 나누기 자체가 해석입니다. 히브리어 판본끼리도 콜론 경계가 서로 다릅니다.
+  그래서 규칙을 먼저 세우고, 판단이 갈리는 곳은 기록합니다.</div>
+</section>
+
+<section id="rules">
+  <h2>규칙</h2>
+  <h3>공통 원칙</h3>
+  <ul>
+    <li>행 나누기의 기준은 한국어 문장 길이가 아니라 원문의 단위(콜론·절·구)다.</li>
+    <li>반복을 다듬지 않는다. 같은 원어 단어는 같은 한국어로 옮긴다.</li>
+    <li>원문이 명사구로 끊기면 번역도 완전한 문장으로 만들지 않고 끊어 둔다.</li>
+    <li>접속사는 논리적 뜻(대조·결과·이유)이 있을 때만 살린다. 단순 연결은 행 나누기와 연결어미가 대신한다.</li>
+    <li>한국어 사정으로 원문 행을 합치거나 나눈 곳은 기록한다.</li>
+  </ul>
+  <h3>히브리어</h3>
+  <ul>
+    <li>시: 평행법 이행 구조가 기본 단위. 대구는 같은 들여쓰기, 종속·부연은 한 단계 들여쓴다.</li>
+    <li>마소라 악센트(아트나흐·실루크)와 BHS 행 구분을 경계의 1차 근거로 삼는다.</li>
+    <li>서사의 와우 연속형은 "그리고"로 옮기지 않는다. 행 나누기가 사슬을 대신하고, 표시 층위에서 행 앞 표시로 보여 줄 수 있다.</li>
+    <li>연 구분은 후렴·화자 교체·주제 전환 같은 구조적 신호를 따른다.</li>
+  </ul>
+  <h3>헬라어</h3>
+  <ul>
+    <li>분사구·관계절의 시작점이 행 경계가 된다. 종속 층위는 들여쓰기로 보여 준다.</li>
+    <li>접속사·불변화사의 전환 지점 앞을 행 경계로 삼는다.</li>
+    <li>어순상 강조된 말은 표시 층위에서 굵게 표시할 수 있다. 강조 판단은 해석이므로 기본 화면에서는 표시하지 않는다.</li>
+    <li>동사 시상(아오리스트·미완료·완료)은 표시 층위에서 색으로 구분할 수 있다.</li>
+    <li>마가복음·요한계시록의 카이 사슬은 히브리어 서사와 같은 원칙을 적용한다.</li>
+  </ul>
+  <h3>웹 표시 층위</h3>
+  <ul>
+    <li>기본 화면은 행 나누기와 들여쓰기만 있는 깨끗한 본문.</li>
+    <li>강조·시상·사슬 표시는 켜고 끌 수 있는 층위로 얹는다.</li>
+    <li>데이터는 단어 단위 JSON으로 저장하고 정적 페이지가 읽어 그린다.</li>
+  </ul>
+</section>
+
+<section id="example">
+  <h2>예시 비교 — 시편 18:1–2</h2>
+  <h3>한 문장 한 행</h3>
+  <div class="passage">
+    <span class="line">하나님은 나의 힘이십니다</span>
+    <span class="line">나는 하나님을 사랑합니다</span>
+    <span class="line">하나님은 내 반석이십니다</span>
+    <span class="line">하나님은 내 요새이십니다</span>
+    <span class="line">하나님은 나를 건져주시는 분이십니다</span>
+  </div>
+  <p>읽기에는 편하지만 어느 줄끼리 짝인지, 무엇이 중심이고 무엇이 부연인지 보이지 않습니다.</p>
+  <h3>원문 구조대로</h3>
+  <div class="passage">
+    <span class="line">여호와, 나의 힘이시여</span>
+    <span class="line i1">당신을 사랑합니다</span>
+    <div class="stanza"></div>
+    <span class="line">여호와는 나의 반석,</span>
+    <span class="line i1">나의 요새,</span>
+    <span class="line i1">나를 건지시는 분</span>
+    <span class="line">나의 하나님,</span>
+    <span class="line i1">내가 피할 바위,</span>
+    <span class="line i1">나의 방패,</span>
+    <span class="line i1">구원의 뿔,</span>
+    <span class="line i1">나의 산성</span>
+  </div>
+  <p>원문의 명사구 나열 구조가 그대로 드러나고, 쌓아 올리는 느낌과 위계가 보입니다.</p>
+</section>
+
+<section id="passages">
+  <h2>시범 본문</h2>
+  <div class="controls">
+    <button data-layer="show-emph">강조 표시</button>
+    <button data-layer="show-aspect">동사 시상</button>
+    <button data-layer="show-chain">와우 사슬</button>
+  </div>
+
+  <h3>창세기 1:1–5</h3>
+  <div class="passage">
+    <span class="line"><span class="vn">1</span><span class="w" data-orig="בְּרֵאשִׁית" data-meta="베레쉬트 · H7225 · 명사 여성 단수" data-desc="시작, 처음. 전치사 베(בְּ, ~에)가 붙은 형태.">태초에</span></span>
+    <span class="line i1"><span class="w" data-orig="אֱלֹהִים" data-meta="엘로힘 · H430 · 명사 남성 복수형" data-desc="하나님. 복수형 어미를 쓰지만 동사는 단수로 받는다.">하나님</span>이 <span class="w" data-orig="שָׁמַיִם" data-meta="샤마임 · H8064" data-desc="하늘, 하늘들.">하늘</span>과 <span class="w" data-orig="אֶרֶץ" data-meta="에레츠 · H776" data-desc="땅, 육지, 나라.">땅</span>을 <span class="aor"><span class="w" data-orig="בָּרָא" data-meta="바라 · H1254 · 칼 완료 3인칭 남성 단수" data-desc="창조하다. 주어가 항상 하나님인 동사.">창조하셨다</span></span></span>
+    <span class="line"><span class="vn">2</span>땅은 <span class="w" data-orig="תֹהוּ" data-meta="토후 · H8414" data-desc="형태 없음, 황무함.">혼돈</span>하고 <span class="w" data-orig="בֹהוּ" data-meta="보후 · H922" data-desc="비어 있음. 토후와 짝을 이뤄 운을 맞춘다.">공허</span>하며</span>
+    <span class="line i1"><span class="w" data-orig="חֹשֶׁךְ" data-meta="호셰크 · H2822" data-desc="어둠.">어둠</span>이 <span class="w" data-orig="תְּהוֹם" data-meta="테홈 · H8415" data-desc="깊은 물, 심연.">깊음</span> 위에 있고</span>
+    <span class="line i1"><span class="w" data-orig="רוּחַ" data-meta="루아흐 · H7307" data-desc="바람, 숨, 영. 문맥에 따라 갈리는 단어.">영</span>이 <span class="w" data-orig="מַיִם" data-meta="마임 · H4325" data-desc="물.">물</span> 위에 <span class="impf">움직이고 계셨다</span></span>
+    <div class="stanza"></div>
+    <span class="line chain"><span class="vn">3</span>하나님이 <span class="aor">말씀하셨다</span>:</span>
+    <span class="line i1">"<span class="w" data-orig="אוֹר" data-meta="오르 · H216" data-desc="빛.">빛</span>이 있으라"</span>
+    <span class="line chain">빛이 <span class="aor">있었다</span></span>
+    <span class="line chain"><span class="vn">4</span>하나님이 빛을 <span class="aor">보셨다</span>, <span class="w" data-orig="טוֹב" data-meta="토브 · H2896 · 형용사" data-desc="좋은, 선한. 창세기 1장의 후렴.">좋았다</span></span>
+    <span class="line chain">하나님이 빛과 어둠을 <span class="aor">나누셨다</span></span>
+    <span class="line chain"><span class="vn">5</span>하나님이 빛을 <span class="w" data-orig="יוֹם" data-meta="욤 · H3117" data-desc="낮, 날. 여기서 밤과 짝을 이뤄 낮을 가리킨다.">낮</span>이라 <span class="aor">부르셨다</span></span>
+    <span class="line chain">어둠을 <span class="w" data-orig="לַיְלָה" data-meta="라일라 · H3915" data-desc="밤.">밤</span>이라 <span class="aor">부르셨다</span></span>
+    <span class="line chain">저녁이 <span class="aor">있었다</span></span>
+    <span class="line chain">아침이 <span class="aor">있었다</span></span>
+    <span class="line i1">첫째 날</span>
+  </div>
+
+  <h3>이사야 65:13</h3>
+  <div class="passage">
+    <span class="line"><span class="w" data-orig="הִנֵּה" data-meta="힌네 · H2009 · 감탄사" data-desc="보라, 여기. 독자의 주의를 끄는 표지.">보라</span>, 나의 종들은 먹을 것이로되</span>
+    <span class="line i1">너희는 주릴 것이니라</span>
+    <span class="line">보라, 나의 종들은 마실 것이로되</span>
+    <span class="line i1">너희는 갈할 것이니라</span>
+    <span class="line">보라, 나의 종들은 기뻐할 것이로되</span>
+    <span class="line i1">너희는 수치를 당할 것이니라</span>
+    <span class="line">보라, 나의 종들은 마음이 즐거우므로 노래할 것이로되</span>
+    <span class="line i1">너희는 마음이 슬프므로 울며</span>
+    <span class="line i1">심령이 상하므로 통곡할 것이며</span>
+  </div>
+
+  <h3>에베소서 1:3–4</h3>
+  <div class="passage">
+    <span class="line"><span class="vn">3</span><span class="emph"><span class="w" data-orig="εὐλογητὸς" data-meta="율로게토스 · G2128 · 형용사" data-desc="찬송받으실, 복되신. 문장 맨 앞에 놓여 강조된다.">찬송받으실 분</span></span>은</span>
+    <span class="line i1">우리 주 예수 그리스도의 하나님 아버지,</span>
+    <span class="line i1">그리스도 안에서 하늘의 모든 영적 복으로</span>
+    <span class="line i2">우리를 <span class="aor"><span class="w" data-orig="εὐλογήσας" data-meta="율로게사스 · G2127 · 아오리스트 분사" data-desc="복 주다. 앞의 율로게토스와 같은 어근의 울림.">복 주신</span></span> 분</span>
+    <span class="line"><span class="vn">4</span>세상의 기초가 놓이기 전에</span>
+    <span class="line i1">그리스도 안에서 우리를 <span class="aor"><span class="w" data-orig="ἐξελέξατο" data-meta="엑셀렉사토 · G1586 · 아오리스트 중간태" data-desc="골라내다, 택하다. 중간태로 자기 백성으로 삼으심을 나타낸다.">택하셨으니</span></span></span>
+    <span class="line i2">그 앞에서 거룩하고 흠 없게 하시려는 것</span>
+  </div>
+</section>
+</main>
+<div class="legend">
+  범례 — 동사 시상: 주황 실선 = 아오리스트(한 번의 행위), 파랑 점선 = 미완료(계속되는 행위), 초록 겹선 = 완료.
+  시상 구분은 학계에서 논의가 이어지는 영역이며, 이 표시는 하나의 해석을 보여 줍니다.
+  강조 표시는 어순에 근거한 번역자의 판단입니다.
+</div>
+<div id="popup"></div>
+<script>
+  var popup = document.getElementById('popup');
+  document.querySelectorAll('.w').forEach(function (el) {
+    el.addEventListener('click', function () {
+      popup.innerHTML = '<button class="close" onclick="document.getElementById(\'popup\').style.display=\'none\'">×</button>'
+        + '<div class="orig">' + el.dataset.orig + '</div>'
+        + '<div class="meta">' + el.dataset.meta + '</div>'
+        + '<div>' + el.dataset.desc + '</div>';
+      popup.style.display = 'block';
+    });
+  });
+</script>
+<script>
+  document.querySelectorAll('.controls button').forEach(function (btn) {
+    btn.addEventListener('click', function () {
+      document.body.classList.toggle(btn.dataset.layer);
+      btn.classList.toggle('on');
+    });
+  });
+</script>
+</body>
+</html>
